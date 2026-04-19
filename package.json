@@ -1,0 +1,16 @@
+{
+  "name": "bolletta-ai",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Bolletta AI — estrattore bollette gas/luce con vision LLM",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  }
+}

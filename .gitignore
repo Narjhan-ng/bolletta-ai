@@ -1,0 +1,37 @@
+node_modules
+.env
+.env.*
+!.env.example
+
+# storage — file caricati dagli utenti (dati personali)
+storage/bills/*
+!storage/bills/.gitkeep
+apps/api/storage/bills/*
+!apps/api/storage/bills/.gitkeep
+
+# claude code local settings
+.claude/settings.local.json
+
+# build artifacts
+apps/*/build
+apps/*/.nuxt
+apps/*/.output
+apps/*/.adonisjs
+apps/*/dist
+packages/*/dist
+
+# tmp
+apps/*/tmp
+tmp
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
